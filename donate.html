@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Hope For Humanity</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .donation-options {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .donation-btn {
+            padding: 10px 20px;
+            border: 2px solid var(--primary-color);
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+            background: transparent;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .donation-btn.active,
+        .donation-btn:hover {
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        .qr-code {
+            max-width: 200px;
+            margin: 20px auto;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-hands-holding-heart"></i> Hope For Humanity
+            </a>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="donate.html" class="active btn btn-primary">Donate</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Your Support Makes Miracles Happen</h1>
+            <p>Every contribution, no matter how small, helps us bring hope to those in need.</p>
+        </div>
+    </header>
+
+    <!-- Donation Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Make a Donation</h2>
+                    <p>Your donation helps us provide education, healthcare, and essential resources to underprivileged
+                        communities. Choose an amount to donate:</p>
+
+                    <div class="donation-options">
+                        <button class="donation-btn">₹100</button>
+                        <button class="donation-btn">₹250</button>
+                        <button class="donation-btn active">₹500</button>
+                        <button class="donation-btn">₹1000</button>
+                        <button class="donation-btn">Custom</button>
+                    </div>
+
+                    <form style="margin-top: 20px;">
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 500;">Enter Amount
+                                (₹)</label>
+                            <input type="number" value="500" class="form-control"
+                                style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px;">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Proceed to Donate</button>
+                    </form>
+                </div>
+                <div class="about-image text-center">
+                    <h3>Scan to Donate via UPI</h3>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=ngo@upi&pn=HopeForHumanity"
+                            alt="UPI QR Code">
+                    </div>
+                    <p class="text-center" style="font-size: 0.9rem; color: #666;">Scan this QR code with any UPI app to
+                        donate instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Hope For Humanity</h3>
+                    <p>Making the world a better place, one step at a time. Join us in our journey to bring hope and
+                        change lives.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Our Programs</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 NGO Street, City, Country</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@hopeforhumanity.org</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2025 Hope For Humanity NGO. Designed & Built by Lokesh Boligorla.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Simple script to handle donation button selection
+        const donationBtns = document.querySelectorAll('.donation-btn');
+        const amountInput = document.querySelector('input[type="number"]');
+
+        donationBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                donationBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                if (btn.innerText !== 'Custom') {
+                    amountInput.value = btn.innerText.replace('₹', '');
+                } else {
+                    amountInput.value = '';
+                    amountInput.focus();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
